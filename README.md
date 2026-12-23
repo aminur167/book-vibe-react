@@ -6,7 +6,7 @@ This project was built to demonstrate practical React skills including routing, 
 
 ## Live Demo
 
-Portfolio: 
+Portfolio: https://aminur167.netlify.app/ 
 
 ## Features
 
