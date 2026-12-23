@@ -6,11 +6,7 @@ This project was built to demonstrate practical React skills including routing, 
 
 ## Live Demo
 
-Add your deployed link here:
-
-```txt
-https://your-live-site-link.com
-```
+Portfolio: 
 
 ## Features
 
@@ -100,7 +96,7 @@ src/
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/book-vibe-react.git
+git clone https://github.com/aminur167/book-vibe-react.git
 ```
 
 Go to the project folder:
@@ -212,7 +208,7 @@ Built a responsive React book discovery app with React Router, Context API, loca
 
 ## Author
 
-**Your Name**
+**Md. Aminur Islam**
 
-- GitHub: https://github.com/your-username
-- LinkedIn: https://linkedin.com/in/your-profile
+- GitHub: https://github.com/aminur167
+- LinkedIn: https://www.linkedin.com/in/aminur167/
